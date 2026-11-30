@@ -1,0 +1,16 @@
+name: Ravi
+age: 25
+department: Devops
+
+skills:
+  - Linux
+  - Bash
+  - AWS
+  - Ansible
+
+server:
+  hostname: web01
+  os: RHEL
+  version: 9
+  enabled: true
+  
